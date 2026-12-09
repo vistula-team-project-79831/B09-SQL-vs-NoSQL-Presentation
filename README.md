@@ -13,7 +13,7 @@
 
 ## Links
 
-- **YouTube recording:** YOUTUBE_LINK
+- **YouTube recording:** https://youtu.be/nczsVlEg9YE
 - **PowerPoint presentation (.pptx):** https://github.com/vistula-team-project-79836/B09-SQL-vs-NoSQL-Presentation/blob/main/presentation.pptx
 - **GitHub repository:** https://github.com/vistula-team-project-79836/B09-SQL-vs-NoSQL-Presentation
 
